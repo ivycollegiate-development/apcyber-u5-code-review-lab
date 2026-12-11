@@ -1,6 +1,6 @@
 # AP Cyber Unit 5 Lab: Secure Code Review — Static Analysis & Remediation
 
-**Course**: AP Computer Science Principles — Cybersecurity
+**Course**: AP Cybersecurity (ICollegiate) — Unit 5
 **Unit**: 5 — Application & Data Security
 **Topic**: 5.5 Secure Coding Practices (Code Review, Static Analysis)
 
